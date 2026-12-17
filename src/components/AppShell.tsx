@@ -8,7 +8,9 @@ export function AppShell() {
           SQL Playground
         </NavLink>
         <nav className="topnav" aria-label="Primary">
-          <NavLink to="/lessons/getting-started">Lesson</NavLink>
+          <NavLink to="/lessons" end={false}>
+            Lessons
+          </NavLink>
           <NavLink to="/playground">Playground</NavLink>
         </nav>
       </header>

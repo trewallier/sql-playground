@@ -2,8 +2,7 @@ import { Link } from 'react-router-dom'
 import { datasets, lessons } from '../content'
 
 export function HomePage() {
-  const demoLesson = lessons[0]
-  const demoDataset = datasets[0]
+  const firstLesson = lessons[0]
 
   return (
     <div className="home">
@@ -16,8 +15,8 @@ export function HomePage() {
             on the go — no install, no account, works on phones.
           </p>
           <div className="cta-row">
-            <Link className="btn primary" to={`/lessons/${demoLesson.id}`}>
-              Start demo lesson
+            <Link className="btn primary" to={`/lessons/${firstLesson.id}`}>
+              Start learning
             </Link>
             <Link className="btn ghost" to="/playground">
               Open playground
@@ -34,11 +33,15 @@ WHERE b.genre = 'Computing';`}</pre>
       </section>
 
       <section className="home-section">
-        <h2>What ships in v1</h2>
+        <h2>Learning path</h2>
         <p>
-          One sample dataset (<strong>{demoDataset.title}</strong>) and a guided lesson (
-          <strong>{demoLesson.title}</strong>). The content registry is ready for more lessons and
-          demos later.
+          {lessons.length} guided lessons across {datasets.length} sample datasets — from SELECT
+          fundamentals through joins and aggregates.
+        </p>
+        <p className="home-links">
+          <Link to="/lessons">Browse all lessons</Link>
+          {' · '}
+          <Link to="/playground">Try any dataset in the playground</Link>
         </p>
       </section>
     </div>

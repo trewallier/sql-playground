@@ -30,7 +30,7 @@ export function LessonPage() {
         <h1>Lesson not found</h1>
         <p>
           No lesson with id <code>{lessonId}</code>.{' '}
-          <Link to="/lessons/getting-started">Open the demo lesson</Link>.
+          <Link to="/lessons">Browse all lessons</Link>.
         </p>
       </div>
     )
