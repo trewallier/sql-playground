@@ -4,11 +4,12 @@ Frontend-only SQL learning app. A real **SQLite** database (via [sql.js](https:/
 
 **Live site (after Pages is enabled):** https://trewallier.github.io/sql-playground/
 
-## Features (v1)
+## Features
 
 - In-browser SQLite with resettable sample data
-- Guided **Getting started** lesson (SELECT, WHERE, JOIN, GROUP BY)
-- Free **Playground** against the Bookstore dataset
+- Guided lessons covering SELECT, filtering, joins, and aggregates
+- Multiple sample datasets (Bookstore, Cafe, Sports league, Film club)
+- Free **Playground** against any registered dataset
 - Extensible content registry for more lessons and datasets
 
 ## Local development
