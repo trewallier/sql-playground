@@ -13,7 +13,7 @@ Frontend-only SQL learning app. A real **SQLite** database (via [sql.js](https:/
 
 ## Local development
 
-Requires Node.js 22+ (see `.nvmrc`).
+Requires Node.js 22+ (`.nvmrc` tracks current Node LTS).
 
 ```bash
 npm ci
