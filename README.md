@@ -48,7 +48,12 @@ The deploy workflow sets Vite `base` from `actions/configure-pages` so project-s
 | `.github/dependabot.yml` | Weekly npm + GitHub Actions updates |
 | CI dependency-review job | Flags known-vulnerable deps on PRs |
 
-Also enable **Dependabot alerts** (and Code scanning if prompted) under **Settings → Code security**.
+Also under **Settings → Code security**:
+
+- Enable **Dependency graph** (needed for the PR dependency-review job)
+- Enable **Dependabot alerts** / security updates
+- Enable **Code scanning** if prompted
+
 
 ## Adding content
 
