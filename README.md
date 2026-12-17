@@ -63,7 +63,7 @@ Soft checks on lesson steps use optional `expectedColumns` / `minRows`. Stronger
 ## Architecture notes
 
 - `src/db/SqlEngine.ts` wraps sql.js (`init` / `exec` / `reset` / `getSchema`). Swap engines later behind this API if needed.
-- WASM asset is served from `public/sql-wasm.wasm`.
+- WASM assets are served from `public/` (`sql-wasm.wasm` and `sql-wasm-browser.wasm`); `postinstall` refreshes them from `sql.js`.
 - Database state is **in-memory only**; Reset DB reloads the seed SQL.
 
 ## License
