@@ -46,13 +46,16 @@ The deploy workflow sets Vite `base` from `actions/configure-pages` so project-s
 | `.github/workflows/pages.yml` | Build + deploy static site to Pages |
 | `.github/workflows/codeql.yml` | Code scanning (push/PR + weekly) |
 | `.github/dependabot.yml` | Weekly npm + GitHub Actions updates |
-| CI dependency-review job | Flags known-vulnerable deps on PRs |
+| `.github/workflows/dependency-review.yml` | PR dependency review (opt-in via repo variable) |
 
 Also under **Settings → Code security**:
 
-- Enable **Dependency graph** (needed for the PR dependency-review job)
+- Enable **Dependency graph**
 - Enable **Dependabot alerts** / security updates
 - Enable **Code scanning** if prompted
+
+Then set repository variable `DEPENDENCY_REVIEW_ENABLED=true` (**Settings → Secrets and variables → Actions → Variables**) to turn on the dependency-review workflow.
+
 
 
 ## Adding content
